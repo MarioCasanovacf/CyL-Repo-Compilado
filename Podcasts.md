@@ -11,7 +11,7 @@
 
 ### Ejemplo
 - **Link:** Inserte su link.
-- **Temática:** Filosofía  
+- **Temática:** Haití.  
 - **Notas personales:** Por ejemplo: Recordatorio que en Haití se practica la religión satanica vudú, que es la misma que se requiere para obtener hueso 🦴 con meme COPARMEX (MC) Para que voten bien cuando les toque.
 
 La lista empieza por acá:
